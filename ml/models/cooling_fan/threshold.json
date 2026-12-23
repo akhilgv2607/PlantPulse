@@ -1,5 +1,7 @@
 {
-  "anomaly_score_threshold": 0.020691650161824005,
-  "quantile": 0.975,
-  "normal_validation_false_positive_target": 0.025000000000000022
+  "anomaly_score_threshold": 0.012935596816959771,
+  "selection": "best F1 on labelled synthetic validation data",
+  "validation_precision": 0.801923076923077,
+  "validation_recall": 0.8669438669438669,
+  "validation_f1": 0.8331668331663339
 }

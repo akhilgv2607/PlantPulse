@@ -22,9 +22,9 @@
     "head_deviation_pct"
   ],
   "algorithm": "IsolationForest",
-  "n_estimators": 500,
+  "n_estimators": 300,
   "training_normal_rows": 16000,
-  "validation_normal_rows": 4000,
-  "threshold_quantile": 0.975,
+  "validation_rows": 4000,
+  "threshold_selection": "labelled validation F1",
   "synthetic_data": true
 }
