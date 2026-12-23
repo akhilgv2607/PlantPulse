@@ -1,0 +1,149 @@
+{
+  "combustion_air_fan": {
+    "test_rows": 5000,
+    "actual_anomalies": 608,
+    "predicted_anomalies": 545,
+    "precision": 0.8550458715596331,
+    "recall": 0.7664473684210527,
+    "f1_score": 0.808326105810928,
+    "confusion_matrix_labels": [
+      "normal",
+      "anomaly"
+    ],
+    "confusion_matrix": [
+      [
+        4313,
+        79
+      ],
+      [
+        142,
+        466
+      ]
+    ],
+    "classification_report": {
+      "normal": {
+        "precision": 0.9681257014590348,
+        "recall": 0.9820127504553734,
+        "f1-score": 0.9750197807166271,
+        "support": 4392.0
+      },
+      "anomaly": {
+        "precision": 0.8550458715596331,
+        "recall": 0.7664473684210527,
+        "f1-score": 0.808326105810928,
+        "support": 608.0
+      },
+      "accuracy": 0.9558,
+      "macro avg": {
+        "precision": 0.911585786509334,
+        "recall": 0.8742300594382131,
+        "f1-score": 0.8916729432637776,
+        "support": 5000.0
+      },
+      "weighted avg": {
+        "precision": 0.9543751941432677,
+        "recall": 0.9558,
+        "f1-score": 0.9547498298480941,
+        "support": 5000.0
+      }
+    }
+  },
+  "reheating_furnace": {
+    "test_rows": 5000,
+    "actual_anomalies": 608,
+    "predicted_anomalies": 678,
+    "precision": 0.8289085545722714,
+    "recall": 0.9243421052631579,
+    "f1_score": 0.8740279937791602,
+    "confusion_matrix_labels": [
+      "normal",
+      "anomaly"
+    ],
+    "confusion_matrix": [
+      [
+        4276,
+        116
+      ],
+      [
+        46,
+        562
+      ]
+    ],
+    "classification_report": {
+      "normal": {
+        "precision": 0.989356779268857,
+        "recall": 0.9735883424408015,
+        "f1-score": 0.9814092265320175,
+        "support": 4392.0
+      },
+      "anomaly": {
+        "precision": 0.8289085545722714,
+        "recall": 0.9243421052631579,
+        "f1-score": 0.8740279937791602,
+        "support": 608.0
+      },
+      "accuracy": 0.9676,
+      "macro avg": {
+        "precision": 0.9091326669205642,
+        "recall": 0.9489652238519797,
+        "f1-score": 0.9277186101555888,
+        "support": 5000.0
+      },
+      "weighted avg": {
+        "precision": 0.9698462751457523,
+        "recall": 0.9676,
+        "f1-score": 0.96835166862927,
+        "support": 5000.0
+      }
+    }
+  },
+  "cooling_fan": {
+    "test_rows": 5000,
+    "actual_anomalies": 600,
+    "predicted_anomalies": 654,
+    "precision": 0.8042813455657493,
+    "recall": 0.8766666666666667,
+    "f1_score": 0.8389154704944178,
+    "confusion_matrix_labels": [
+      "normal",
+      "anomaly"
+    ],
+    "confusion_matrix": [
+      [
+        4272,
+        128
+      ],
+      [
+        74,
+        526
+      ]
+    ],
+    "classification_report": {
+      "normal": {
+        "precision": 0.9829728485964105,
+        "recall": 0.9709090909090909,
+        "f1-score": 0.9769037274182484,
+        "support": 4400.0
+      },
+      "anomaly": {
+        "precision": 0.8042813455657493,
+        "recall": 0.8766666666666667,
+        "f1-score": 0.8389154704944178,
+        "support": 600.0
+      },
+      "accuracy": 0.9596,
+      "macro avg": {
+        "precision": 0.8936270970810799,
+        "recall": 0.9237878787878788,
+        "f1-score": 0.907909598956333,
+        "support": 5000.0
+      },
+      "weighted avg": {
+        "precision": 0.9615298682327311,
+        "recall": 0.9596,
+        "f1-score": 0.9603451365873887,
+        "support": 5000.0
+      }
+    }
+  }
+}

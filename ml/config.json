@@ -1,0 +1,52 @@
+{
+  "project": "PlantPulse AI",
+  "data_note": "Synthetic demonstration data only. Documented SBM design specifications are anchors where available; all other values and anomaly patterns are simulation assumptions, not actual RINL telemetry.",
+  "random_seed": 42,
+  "validation_anomaly_threshold_quantile": 0.975,
+  "models": {
+    "combustion_air_fan": {
+      "features": [
+        "inlet_temperature_c",
+        "static_pressure_kpa",
+        "vibration_mm_s",
+        "motor_speed_rpm",
+        "airflow_nm3_h",
+        "power_consumption_kw"
+      ],
+      "model_file": "models/combustion_air_fan/isolation_forest.joblib",
+      "scaler_file": "models/combustion_air_fan/scaler.joblib",
+      "threshold_file": "models/combustion_air_fan/threshold.json"
+    },
+    "reheating_furnace": {
+      "features": [
+        "zone1_temp_c",
+        "zone2_temp_c",
+        "zone3_temp_c",
+        "zone4_temp_c",
+        "zone5_temp_c",
+        "zone6_temp_c",
+        "zone7_temp_c",
+        "zone8_temp_c",
+        "furnace_pressure_pa",
+        "fuel_flow_nm3_h",
+        "billet_throughput_tph"
+      ],
+      "model_file": "models/reheating_furnace/isolation_forest.joblib",
+      "scaler_file": "models/reheating_furnace/scaler.joblib",
+      "threshold_file": "models/reheating_furnace/threshold.json"
+    },
+    "cooling_fan": {
+      "features": [
+        "inlet_air_temperature_c",
+        "airflow_m3_h",
+        "fan_head_mm_h2o",
+        "vibration_mm_s",
+        "motor_speed_rpm",
+        "power_consumption_kw"
+      ],
+      "model_file": "models/cooling_fan/isolation_forest.joblib",
+      "scaler_file": "models/cooling_fan/scaler.joblib",
+      "threshold_file": "models/cooling_fan/threshold.json"
+    }
+  }
+}

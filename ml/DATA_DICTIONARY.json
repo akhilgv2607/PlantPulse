@@ -1,0 +1,31 @@
+{
+  "combustion_air_fan": {
+    "inlet_temperature_c": "Fan inlet air temperature; 45\u00b0C is a documented design reference.",
+    "static_pressure_kpa": "Fan static pressure; 12 kPa documented design reference.",
+    "vibration_mm_s": "Simulated vibration velocity; assumption, no value specified in the source write-up.",
+    "motor_speed_rpm": "Motor speed; 1450 RPM documented specification.",
+    "airflow_nm3_h": "Airflow; 80,000 Nm3/h documented design reference.",
+    "power_consumption_kw": "Simulated electrical power draw; 400 kW is installed motor rating, not assumed continuous consumption."
+  },
+  "reheating_furnace": {
+    "zone1_temp_c": "Simulated temperature for furnace control zone 1; values are illustrative within/around the documented billet heating range.",
+    "zone2_temp_c": "Simulated temperature for furnace control zone 2; values are illustrative within/around the documented billet heating range.",
+    "zone3_temp_c": "Simulated temperature for furnace control zone 3; values are illustrative within/around the documented billet heating range.",
+    "zone4_temp_c": "Simulated temperature for furnace control zone 4; values are illustrative within/around the documented billet heating range.",
+    "zone5_temp_c": "Simulated temperature for furnace control zone 5; values are illustrative within/around the documented billet heating range.",
+    "zone6_temp_c": "Simulated temperature for furnace control zone 6; values are illustrative within/around the documented billet heating range.",
+    "zone7_temp_c": "Simulated temperature for furnace control zone 7; values are illustrative within/around the documented billet heating range.",
+    "zone8_temp_c": "Simulated temperature for furnace control zone 8; values are illustrative within/around the documented billet heating range.",
+    "furnace_pressure_pa": "Simulated furnace pressure; assumption.",
+    "fuel_flow_nm3_h": "Simulated fuel flow; assumption.",
+    "billet_throughput_tph": "Simulated throughput; 200 t/h is documented furnace capacity, not a guaranteed operating rate."
+  },
+  "cooling_fan": {
+    "inlet_air_temperature_c": "Cooling station inlet air temperature; approximately 35\u201340\u00b0C documented.",
+    "airflow_m3_h": "Cooling fan airflow; 60,000 m3/h documented reference.",
+    "fan_head_mm_h2o": "Fan head; 550 mm H2O documented reference.",
+    "vibration_mm_s": "Simulated vibration velocity; assumption.",
+    "motor_speed_rpm": "Simulated motor speed; assumption.",
+    "power_consumption_kw": "Simulated electrical power; assumption."
+  }
+}

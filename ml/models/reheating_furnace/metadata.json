@@ -1,0 +1,41 @@
+{
+  "equipment_type": "REHEATING_FURNACE",
+  "raw_features": [
+    "zone1_temp_c",
+    "zone2_temp_c",
+    "zone3_temp_c",
+    "zone4_temp_c",
+    "zone5_temp_c",
+    "zone6_temp_c",
+    "zone7_temp_c",
+    "zone8_temp_c",
+    "furnace_pressure_pa",
+    "fuel_flow_nm3_h",
+    "billet_throughput_tph"
+  ],
+  "engineered_features": [
+    "zone1_temp_c",
+    "zone2_temp_c",
+    "zone3_temp_c",
+    "zone4_temp_c",
+    "zone5_temp_c",
+    "zone6_temp_c",
+    "zone7_temp_c",
+    "zone8_temp_c",
+    "furnace_pressure_pa",
+    "fuel_flow_nm3_h",
+    "billet_throughput_tph",
+    "zone_temperature_mean_c",
+    "zone_temperature_spread_c",
+    "zone_temperature_std_c",
+    "fuel_per_tonne",
+    "fuel_throughput_product",
+    "furnace_pressure_deviation_pa"
+  ],
+  "algorithm": "IsolationForest",
+  "n_estimators": 500,
+  "training_normal_rows": 16000,
+  "validation_normal_rows": 4000,
+  "threshold_quantile": 0.975,
+  "synthetic_data": true
+}

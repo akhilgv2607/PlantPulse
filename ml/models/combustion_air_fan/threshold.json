@@ -1,0 +1,5 @@
+{
+  "anomaly_score_threshold": 0.021423879332574065,
+  "quantile": 0.975,
+  "normal_validation_false_positive_target": 0.025000000000000022
+}

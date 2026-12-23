@@ -1,0 +1,30 @@
+{
+  "equipment_type": "COOLING_FAN",
+  "raw_features": [
+    "inlet_air_temperature_c",
+    "airflow_m3_h",
+    "fan_head_mm_h2o",
+    "vibration_mm_s",
+    "motor_speed_rpm",
+    "power_consumption_kw"
+  ],
+  "engineered_features": [
+    "inlet_air_temperature_c",
+    "airflow_m3_h",
+    "fan_head_mm_h2o",
+    "vibration_mm_s",
+    "motor_speed_rpm",
+    "power_consumption_kw",
+    "airflow_head_ratio",
+    "power_airflow_ratio",
+    "speed_deviation_rpm",
+    "airflow_deviation_pct",
+    "head_deviation_pct"
+  ],
+  "algorithm": "IsolationForest",
+  "n_estimators": 500,
+  "training_normal_rows": 16000,
+  "validation_normal_rows": 4000,
+  "threshold_quantile": 0.975,
+  "synthetic_data": true
+}

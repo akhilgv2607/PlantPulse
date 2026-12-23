@@ -1,0 +1,31 @@
+{
+  "equipment_type": "COMBUSTION_AIR_FAN",
+  "raw_features": [
+    "inlet_temperature_c",
+    "static_pressure_kpa",
+    "vibration_mm_s",
+    "motor_speed_rpm",
+    "airflow_nm3_h",
+    "power_consumption_kw"
+  ],
+  "engineered_features": [
+    "inlet_temperature_c",
+    "static_pressure_kpa",
+    "vibration_mm_s",
+    "motor_speed_rpm",
+    "airflow_nm3_h",
+    "power_consumption_kw",
+    "pressure_airflow_ratio",
+    "power_airflow_ratio",
+    "speed_deviation_rpm",
+    "temperature_deviation_c",
+    "pressure_deviation_kpa",
+    "airflow_deviation_pct"
+  ],
+  "algorithm": "IsolationForest",
+  "n_estimators": 500,
+  "training_normal_rows": 16000,
+  "validation_normal_rows": 4000,
+  "threshold_quantile": 0.975,
+  "synthetic_data": true
+}
