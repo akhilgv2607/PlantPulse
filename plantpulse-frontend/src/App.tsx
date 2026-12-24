@@ -5,6 +5,8 @@ import Header from "./components/Header";
 import Dashboard from "./pages/Dashboard";
 import EquipmentPage from "./pages/Equipment";
 import AlertsPage from "./pages/Alerts";
+import EquipmentDetails from "./pages/EquipmentDetails";
+import Analytics from "./pages/Analytics";
 
 function App() {
   return (
@@ -19,6 +21,11 @@ function App() {
             <Routes>
               <Route path="/" element={<Dashboard />} />
               <Route path="/equipment" element={<EquipmentPage />} />
+              <Route
+                path="/equipment/:equipmentId"
+                element={<EquipmentDetails />}
+              />
+              <Route path="/analytics" element={<Analytics />} />
               <Route path="/alerts" element={<AlertsPage />} />
             </Routes>
           </main>

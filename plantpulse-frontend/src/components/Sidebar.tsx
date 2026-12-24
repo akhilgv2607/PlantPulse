@@ -1,4 +1,3 @@
-
 import { NavLink } from "react-router-dom";
 import {
   Activity,
@@ -6,12 +5,14 @@ import {
   Settings,
   Bell,
   Factory,
+  BarChart3,
 } from "lucide-react";
 
 const links = [
   { name: "Overview", path: "/", icon: LayoutDashboard },
   { name: "Equipment", path: "/equipment", icon: Factory },
   { name: "Alerts", path: "/alerts", icon: Bell },
+  { name: "Analytics", path: "/analytics", icon: BarChart3 },
 ];
 
 export default function Sidebar() {
