@@ -78,7 +78,8 @@ export default function SensorHistoryChart({
     if (!equipment.length) return;
 
     loadHistory();
-    const timer = setInterval(loadHistory, 3000);
+    // SensorHistoryChart
+    const timer = setInterval(loadHistory, 15000);
 
     return () => clearInterval(timer);
   }, [loadHistory, equipment.length]);

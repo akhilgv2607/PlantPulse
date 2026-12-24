@@ -30,7 +30,19 @@ export default function LiveEquipmentMonitoring({ equipment }: Props) {
       }
     });
 
-    setPredictions(successful);
+    if (successful.length > 0) {
+    setPredictions((previous) => {
+      const updated = new Map(
+        previous.map((item) => [item.equipmentId, item])
+      );
+
+      successful.forEach((item) => {
+        updated.set(item.equipmentId, item);
+      });
+
+      return Array.from(updated.values());
+  });
+}
     setErrors(failed);
   }, [equipment]);
 

@@ -1,4 +1,4 @@
-/ml
-.ml
-ml
-/ml/
+ml/models
+/_pycache_/
+/node_modules/
+/public/

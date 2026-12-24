@@ -22,7 +22,8 @@ export default function LatestAlerts() {
   useEffect(() => {
     loadAlerts();
 
-    const timer = setInterval(loadAlerts, 3000);
+    // LatestAlerts
+    const timer = setInterval(loadAlerts, 10000);
     return () => clearInterval(timer);
   }, [loadAlerts]);
 
